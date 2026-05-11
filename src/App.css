@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  background: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #111827;
+  margin-bottom: 30px;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+textarea {
+  width: 100%;
+  height: 180px;
+  padding: 12px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.question {
+  border-top: 1px solid #e5e7eb;
+  padding: 20px 0;
+}
+
+.question:first-child {
+  border-top: none;
+}
+
+.question h3 {
+  color: #2563eb;
+}
+
+.quiz {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.answer {
+  margin-top: 10px;
+  color: #059669;
+  font-weight: bold;
+}
+.score {
+  background: #111827;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.gray-button {
+  background: #6b7280;
+}
+
+.gray-button:hover {
+  background: #4b5563;
+}
+
+.answer-row {
+  margin-top: 15px;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 10px;
+}
+
+.answer-row label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.correct {
+  margin-left: 10px;
+  color: #059669;
+  font-weight: bold;
+}
+
+.wrong {
+  margin-left: 10px;
+  color: #dc2626;
+  font-weight: bold;
+}
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.empty {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.delete-button {
+  background: #dc2626;
+  margin-top: 15px;
+}
+
+.delete-button:hover {
+  background: #b91c1c;
+}
